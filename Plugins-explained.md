@@ -1,8 +1,7 @@
 # Anatomy
 
-Plugins are python packages. Here is the structure of a python 
-
 The root directory decides its plugin ID. Remark: if the name ends with `_plugin`, it will be stripped and ignored.
+
 * `__init__.py` is necessary as it is a python package.
 * `__install__.py` run your installations in here using `installing.py`
 * `requirements.txt` your plugin's python requirements
