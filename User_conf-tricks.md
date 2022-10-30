@@ -11,7 +11,7 @@ prompts = [
     "Inside a strange contorted psychedelic cave with distance and horizon, airbrushed art, impressionism"
 ]
 
-sd1111.txt2img = dict(
+defaults.sd1111.txt2img = dict(
     prompt=lambda: random.choice(prompts)
 )
 ```
