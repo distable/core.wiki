@@ -13,7 +13,9 @@ Please see [src_core/server.py](https://github.com/distable/core/blob/master/src
 
 A shell allows using stable-core in the CLI by sending commands to it.
 
-A command is automatically created for each job
+* A command is automatically created for each job.
+* Type `help` to see all the available commands, or `help <command>` to see information about a particular command.
+* Job parameters are entered like this `txt2img prompt="My prompt" cfg=9 sampler='dpm2'`
 
 ## Jobs
 
